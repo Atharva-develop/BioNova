@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sujay BioNova</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.min.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+   <div id="main" data-scroll-container>
+
+    <nav>
+        <ul>
+            <li><h1>BioNova</h1></li>
+            <li><a href="chip.html">Neural Chips</a></li>
+            <li><a href="heart.html">Artificial Heart</a></li>
+            <li><a href="pro.html">Prosthetics</a></li>
+        </ul>
+    </nav>
+
+    <div id="landing">
+       
+            <div id="bg">
+                <img src="logo.jpg" alt="logo" class="animate__animated animate__fadeIn">
+            </div>
+            <div id="titlediv" data-scroll data-scroll-speed="2">
+                <h1 id="title" class="animate__animated animate__fadeInDown"> <a style="color: gold;">SUJAY</a> BioNova</h1>
+                <p class="animate__animated animate__fadeInUp" id="slogan">Where neurons are wired to silicon, where dying hearts find life, and where human touch is rebuilt by technology.</p>
+            </div>
+        </div>
+   
+        <hr class="white-line">
+
+        <div id="about">
+            <div id="left">
+                <video src="v1.mp4" width="450" height="250" autoplay muted loop></video>
+                <h1>About Us</h1>
+            </div>
+
+            <div id="right">
+                <p>
+  At SUJAY BioNova, we pioneer biomedical engineering, bridging biology and technology to transform lives.<br><br>
+  We develop advanced neural chips, artificial hearts, and prosthetics that seamlessly integrate with the human body.<br><br>
+  Our goal: empower individuals, overcome limitations, and redefine healthcare for a brighter future.
+</p>
+
+            </div>
+        </div>
+
+        <hr class="white-line" style="margin-top: -20px;">        
+
+        <div id="innovation">
+            <h1 style="font-size: 3rem;" data-scroll data-scroll-speed="2">Our Innovations</h1>
+
+            <ol>
+                <li data-scroll data-scroll-speed="2"> <h2>Neural Chips</h2></li>
+                <model-viewer data-scroll data-scroll-speed="2"
+    src="neuralink_chip/scene.gltf"
+    alt="Sujay BioNova Neural Chip"
+    auto-rotate
+    camera-controls
+    background-color="#000000"
+    style="width: 800px; height: 800px; margin-top: 50px; ">
+</model-viewer>
+
+                <li data-scroll data-scroll-speed="2"> <h2>Prosthetic robotic arm</h2></li>
+
+                <model-viewer data-scroll data-scroll-speed="2"
+    src="edward_arm_automail/scene.gltf"
+    alt="Sujay BioNova Prosthetic Arm"
+    auto-rotate
+    camera-controls
+    background-color="#000000"
+    style="width: 800px; height: 800px; margin-top: 50px; ">
+</model-viewer>
+
+                <li data-scroll data-scroll-speed="2">
+                    <h2>Artificial Heart</h2>
+                </li>
+                <model-viewer data-scroll data-scroll-speed="2"
+    src="total_artificial_heart_3d_model/scene.gltf"
+    alt="Sujay BioNova Artificial Heart"
+    auto-rotate
+    camera-controls
+    background-color="#000000"
+    style="width: 800px; height: 800px; margin-top: 50px; ">
+</model-viewer>
+
+            </ol>
+
+  
+        </div>
+
+
+
+    </div>
+   
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.min.js"></script>
+   <script src="script.js"></script>
+</body>
+</html>

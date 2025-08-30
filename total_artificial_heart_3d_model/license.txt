@@ -1,0 +1,11 @@
+Model Information:
+* title:	Total Artificial Heart 3D model
+* source:	https://sketchfab.com/3d-models/total-artificial-heart-3d-model-3fc77b4801e246108310bfa15be429ad
+* author:	3825633 (https://sketchfab.com/3825633)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Total Artificial Heart 3D model" (https://sketchfab.com/3d-models/total-artificial-heart-3d-model-3fc77b4801e246108310bfa15be429ad) by 3825633 (https://sketchfab.com/3825633) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

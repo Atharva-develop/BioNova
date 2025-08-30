@@ -1,0 +1,11 @@
+Model Information:
+* title:	Edward Arm Automail
+* source:	https://sketchfab.com/3d-models/edward-arm-automail-ee490a1766144addb9772e4cb14daeec
+* author:	Ahbangkun (https://sketchfab.com/Ahbangkun)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Edward Arm Automail" (https://sketchfab.com/3d-models/edward-arm-automail-ee490a1766144addb9772e4cb14daeec) by Ahbangkun (https://sketchfab.com/Ahbangkun) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
